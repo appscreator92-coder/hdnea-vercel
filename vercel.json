@@ -10,7 +10,7 @@
   "crons": [
     {
       "path": "/api/update",
-      "schedule": "30 20 * * *"
+      "schedule": "0 */3 * * *"
     }
   ]
 }
