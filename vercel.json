@@ -1,0 +1,16 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["bom1"],
+  "functions": {
+    "api/update.py": {
+      "maxDuration": 300
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/update",
+      "schedule": "30 20 * * *"
+    }
+  ]
+}
